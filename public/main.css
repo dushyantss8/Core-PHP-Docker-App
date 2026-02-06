@@ -1,0 +1,121 @@
+/* ===== Base Layout ===== */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f6f8;
+    margin: 0;
+    padding: 40px;
+}
+
+/* ===== Card / Container ===== */
+.card,
+.table-container {
+    max-width: 800px;
+    margin: auto;
+    background: #ffffff;
+    padding: 30px 35px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.card {
+    max-width: 500px;
+}
+
+h1 {
+    margin-bottom: 25px;
+    font-size: 22px;
+    color: #333;
+    text-align: center;
+}
+
+/* ===== Table Styles ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead {
+    background-color: #2d3748;
+    color: #ffffff;
+}
+
+th, td {
+    padding: 12px 14px;
+    text-align: left;
+}
+
+th {
+    font-size: 14px;
+    letter-spacing: 0.5px;
+}
+
+tbody tr {
+    border-bottom: 1px solid #e2e8f0;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f8fafc;
+}
+
+tbody tr:hover {
+    background-color: #edf2f7;
+}
+
+/* ===== Status Badges ===== */
+.status {
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.status-0 { background: #ffeeba; color: #856404; } /* Pending */
+.status-1 { background: #c3e6cb; color: #155724; } /* Paid */
+.status-2 { background: #e2e3e5; color: #383d41; } /* Void */
+.status-3 { background: #f5c6cb; color: #721c24; } /* Failed */
+
+/* ===== Form Styles ===== */
+.form-group {
+    margin-bottom: 18px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 14px;
+    color: #555;
+}
+
+input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #d2d6dc;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input:focus {
+    outline: none;
+    border-color: #2d3748;
+    box-shadow: 0 0 0 2px rgba(45, 55, 72, 0.1);
+}
+
+/* ===== Button ===== */
+.btn {
+    margin-top: 10px;
+    width: 100%;
+    padding: 11px;
+    background-color: #2d3748;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.btn:hover {
+    background-color: #1a202c;
+}
